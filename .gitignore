@@ -4,6 +4,8 @@ MAINTAINER_NOTES.md
 # Python scripts & virtual env
 scripts/
 .venv/
+# Node build tooling
+node_modules/
 
 # OS junk
 .DS_Store
