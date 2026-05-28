@@ -1,0 +1,1678 @@
+[
+  {
+    "country_name": "Afghanistan",
+    "standard_country_name": "Afghanistan"
+  },
+  {
+    "country_name": "Albania",
+    "standard_country_name": "Albania"
+  },
+  {
+    "country_name": "Algeria",
+    "standard_country_name": "Algeria"
+  },
+  {
+    "country_name": "Andorra",
+    "standard_country_name": "Andorra"
+  },
+  {
+    "country_name": "Angola",
+    "standard_country_name": "Angola"
+  },
+  {
+    "country_name": "Anguilla",
+    "standard_country_name": "Anguilla"
+  },
+  {
+    "country_name": "Antarctica",
+    "standard_country_name": "Antarctica"
+  },
+  {
+    "country_name": "Antigua and Barbuda",
+    "standard_country_name": "Antigua and Barbuda"
+  },
+  {
+    "country_name": "Argentina",
+    "standard_country_name": "Argentina"
+  },
+  {
+    "country_name": "Armenia",
+    "standard_country_name": "Armenia"
+  },
+  {
+    "country_name": "Aruba",
+    "standard_country_name": "Aruba"
+  },
+  {
+    "country_name": "Australasia",
+    "standard_country_name": "Australasia"
+  },
+  {
+    "country_name": "Australia",
+    "standard_country_name": "Australia"
+  },
+  {
+    "country_name": "Austria",
+    "standard_country_name": "Austria"
+  },
+  {
+    "country_name": "Azerbaijan",
+    "standard_country_name": "Azerbaijan"
+  },
+  {
+    "country_name": "Bahama Islands, The",
+    "standard_country_name": "Bahamas"
+  },
+  {
+    "country_name": "Bahamas",
+    "standard_country_name": "Bahamas"
+  },
+  {
+    "country_name": "Bahamas The",
+    "standard_country_name": "Bahamas"
+  },
+  {
+    "country_name": "Bahrain",
+    "standard_country_name": "Bahrain"
+  },
+  {
+    "country_name": "Bailiwick of Jersey",
+    "standard_country_name": "Bailiwick of Jersey"
+  },
+  {
+    "country_name": "Bangladesh",
+    "standard_country_name": "Bangladesh"
+  },
+  {
+    "country_name": "Barbados",
+    "standard_country_name": "Barbados"
+  },
+  {
+    "country_name": "Belarus",
+    "standard_country_name": "Belarus"
+  },
+  {
+    "country_name": "Belgium",
+    "standard_country_name": "Belgium"
+  },
+  {
+    "country_name": "Belize",
+    "standard_country_name": "Belize"
+  },
+  {
+    "country_name": "Benin",
+    "standard_country_name": "Benin"
+  },
+  {
+    "country_name": "Benin, Republic of",
+    "standard_country_name": "Benin"
+  },
+  {
+    "country_name": "Bermuda",
+    "standard_country_name": "Bermuda"
+  },
+  {
+    "country_name": "Bhutan",
+    "standard_country_name": "Bhutan"
+  },
+  {
+    "country_name": "Blue Book",
+    "standard_country_name": "Blue Book"
+  },
+  {
+    "country_name": "Bohemia",
+    "standard_country_name": "Bohemia"
+  },
+  {
+    "country_name": "Bolivia",
+    "standard_country_name": "Bolivia"
+  },
+  {
+    "country_name": "Bolivia (Plurinational State of)",
+    "standard_country_name": "Bolivia"
+  },
+  {
+    "country_name": "Bonaire, Sin Eustatius And Saba",
+    "standard_country_name": "Caribbean Netherlands"
+  },
+  {
+    "country_name": "Bosnia and Herzegovina",
+    "standard_country_name": "Bosnia and Herzegovina"
+  },
+  {
+    "country_name": "Bosnia-Herzegovina",
+    "standard_country_name": "Bosnia and Herzegovina"
+  },
+  {
+    "country_name": "Botswana",
+    "standard_country_name": "Botswana"
+  },
+  {
+    "country_name": "Botswana, Republic of",
+    "standard_country_name": "Botswana"
+  },
+  {
+    "country_name": "Brazil",
+    "standard_country_name": "Brazil"
+  },
+  {
+    "country_name": "British Anguilla",
+    "standard_country_name": "Anguilla"
+  },
+  {
+    "country_name": "British Indian",
+    "standard_country_name": "British Indian"
+  },
+  {
+    "country_name": "British Virgin Islands",
+    "standard_country_name": "Virgin Islands (UK)"
+  },
+  {
+    "country_name": "Brunei",
+    "standard_country_name": "Brunei"
+  },
+  {
+    "country_name": "Brunei Darussalam",
+    "standard_country_name": "Brunei"
+  },
+  {
+    "country_name": "Bulgaria",
+    "standard_country_name": "Bulgaria"
+  },
+  {
+    "country_name": "Burkina Faso",
+    "standard_country_name": "Burkina Faso"
+  },
+  {
+    "country_name": "Burkina-Faso",
+    "standard_country_name": "Burkina Faso"
+  },
+  {
+    "country_name": "Burma",
+    "standard_country_name": "Myanmar"
+  },
+  {
+    "country_name": "Burundi",
+    "standard_country_name": "Burundi"
+  },
+  {
+    "country_name": "C√¥te d'Ivoire",
+    "standard_country_name": "Ivory Coast"
+  },
+  {
+    "country_name": "Cabo Verde",
+    "standard_country_name": "Cape Verde"
+  },
+  {
+    "country_name": "Cambodia",
+    "standard_country_name": "Cambodia"
+  },
+  {
+    "country_name": "Cameroon",
+    "standard_country_name": "Cameroon"
+  },
+  {
+    "country_name": "Cameroon, Federal Republic of",
+    "standard_country_name": "Cameroon"
+  },
+  {
+    "country_name": "Canada",
+    "standard_country_name": "Canada"
+  },
+  {
+    "country_name": "Canary Islands",
+    "standard_country_name": "Canary Islands"
+  },
+  {
+    "country_name": "Cape Verde",
+    "standard_country_name": "Cape Verde"
+  },
+  {
+    "country_name": "Cape Verde Islands",
+    "standard_country_name": "Cape Verde"
+  },
+  {
+    "country_name": "Cayman Islands",
+    "standard_country_name": "Cayman Islands"
+  },
+  {
+    "country_name": "Central African Republic",
+    "standard_country_name": "Central African Republic"
+  },
+  {
+    "country_name": "Chad",
+    "standard_country_name": "Chad"
+  },
+  {
+    "country_name": "Chad, Republic of",
+    "standard_country_name": "Chad"
+  },
+  {
+    "country_name": "Channel Islands",
+    "standard_country_name": "Channel Islands"
+  },
+  {
+    "country_name": "Chile",
+    "standard_country_name": "Chile"
+  },
+  {
+    "country_name": "China",
+    "standard_country_name": "China"
+  },
+  {
+    "country_name": "China, People's Republic of",
+    "standard_country_name": "China"
+  },
+  {
+    "country_name": "Chinese Taipei",
+    "standard_country_name": "Taiwan"
+  },
+  {
+    "country_name": "Christmas Island",
+    "standard_country_name": "Christmas Island"
+  },
+  {
+    "country_name": "Cocos (Keeling) Islands",
+    "standard_country_name": "Cocos (Keeling) Islands"
+  },
+  {
+    "country_name": "Colombia",
+    "standard_country_name": "Colombia"
+  },
+  {
+    "country_name": "Comoros",
+    "standard_country_name": "Comoros"
+  },
+  {
+    "country_name": "Congo",
+    "standard_country_name": "Congo"
+  },
+  {
+    "country_name": "Congo (Brazzaville)",
+    "standard_country_name": "Congo"
+  },
+  {
+    "country_name": "Congo (Kinshasa)",
+    "standard_country_name": "DR Congo"
+  },
+  {
+    "country_name": "Congo Democratic Republic of",
+    "standard_country_name": "DR Congo"
+  },
+  {
+    "country_name": "Congo Republic of",
+    "standard_country_name": "Congo"
+  },
+  {
+    "country_name": "Congo, Democratic Republic of the",
+    "standard_country_name": "DR Congo"
+  },
+  {
+    "country_name": "Congo, People's Republic of the",
+    "standard_country_name": "Congo"
+  },
+  {
+    "country_name": "Contributions to UN regular budget",
+    "standard_country_name": "Contributions to UN regular budget"
+  },
+  {
+    "country_name": "Cook Islands",
+    "standard_country_name": "Cook Islands"
+  },
+  {
+    "country_name": "Costa Rica",
+    "standard_country_name": "Costa Rica"
+  },
+  {
+    "country_name": "Cote d'Ivoire",
+    "standard_country_name": "Ivory Coast"
+  },
+  {
+    "country_name": "Côte d'Ivoire",
+    "standard_country_name": "Ivory Coast"
+  },
+  {
+    "country_name": "Country of Citizenship not stated",
+    "standard_country_name": "Country of Citizenship not stated"
+  },
+  {
+    "country_name": "Croatia",
+    "standard_country_name": "Croatia"
+  },
+  {
+    "country_name": "Cuba",
+    "standard_country_name": "Cuba"
+  },
+  {
+    "country_name": "Curacao",
+    "standard_country_name": "Curacao"
+  },
+  {
+    "country_name": "Cyprus",
+    "standard_country_name": "Cyprus"
+  },
+  {
+    "country_name": "Czech Republic",
+    "standard_country_name": "Czech Republic"
+  },
+  {
+    "country_name": "Czechia",
+    "standard_country_name": "Czech Republic"
+  },
+  {
+    "country_name": "Czechoslovakia",
+    "standard_country_name": "Czechoslovakia"
+  },
+  {
+    "country_name": "Delegate (UN Intranet - iSeek for Member States)",
+    "standard_country_name": "Delegate (UN Intranet - iSeek for Member States)"
+  },
+  {
+    "country_name": "Democratic People's Republic of Korea",
+    "standard_country_name": "North Korea"
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "standard_country_name": "DR Congo"
+  },
+  {
+    "country_name": "Democratic Republic Of Timor Leste",
+    "standard_country_name": "Timor Leste"
+  },
+  {
+    "country_name": "Denmark",
+    "standard_country_name": "Denmark"
+  },
+  {
+    "country_name": "Djibouti",
+    "standard_country_name": "Djibouti"
+  },
+  {
+    "country_name": "Djibouti, Republic of",
+    "standard_country_name": "Djibouti"
+  },
+  {
+    "country_name": "Dominica",
+    "standard_country_name": "Dominica"
+  },
+  {
+    "country_name": "Dominican Republic",
+    "standard_country_name": "Dominican Republic"
+  },
+  {
+    "country_name": "East Germany",
+    "standard_country_name": "German Democratic Republic (Germany)"
+  },
+  {
+    "country_name": "East Germeny",
+    "standard_country_name": "German Democratic Republic (Germany)"
+  },
+  {
+    "country_name": "East Timor, Democratic Republic of",
+    "standard_country_name": "Timor Leste"
+  },
+  {
+    "country_name": "Ecuador",
+    "standard_country_name": "Ecuador"
+  },
+  {
+    "country_name": "Egypt",
+    "standard_country_name": "Egypt"
+  },
+  {
+    "country_name": "Egypt Arab Republic of",
+    "standard_country_name": "Egypt"
+  },
+  {
+    "country_name": "El Salvador",
+    "standard_country_name": "El Salvador"
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "standard_country_name": "Equatorial Guinea"
+  },
+  {
+    "country_name": "Equatorial Guinea, Republic of",
+    "standard_country_name": "Equatorial Guinea"
+  },
+  {
+    "country_name": "Eritrea",
+    "standard_country_name": "Eritrea"
+  },
+  {
+    "country_name": "Estonia",
+    "standard_country_name": "Estonia"
+  },
+  {
+    "country_name": "Eswatini",
+    "standard_country_name": "Eswatini"
+  },
+  {
+    "country_name": "Ethiopia",
+    "standard_country_name": "Ethiopia"
+  },
+  {
+    "country_name": "Europian Union",
+    "standard_country_name": "Europian Union"
+  },
+  {
+    "country_name": "Falkland Islands",
+    "standard_country_name": "Falkland Islands"
+  },
+  {
+    "country_name": "Faroe Islands",
+    "standard_country_name": "Faroe Islands"
+  },
+  {
+    "country_name": "Federal Republic of Germany",
+    "standard_country_name": "West Germany"
+  },
+  {
+    "country_name": "Federation Of Saint Kitts And Nevis",
+    "standard_country_name": "Saint Kitts and Nevis"
+  },
+  {
+    "country_name": "Fiji",
+    "standard_country_name": "Fiji"
+  },
+  {
+    "country_name": "Finland",
+    "standard_country_name": "Finland"
+  },
+  {
+    "country_name": "France",
+    "standard_country_name": "France"
+  },
+  {
+    "country_name": "French Guiana",
+    "standard_country_name": "French Guiana"
+  },
+  {
+    "country_name": "French Polynesia",
+    "standard_country_name": "French Polynesia"
+  },
+  {
+    "country_name": "French Southern and Antarctic Lands",
+    "standard_country_name": "French Southern and Antarctic Lands"
+  },
+  {
+    "country_name": "Gabon",
+    "standard_country_name": "Gabon"
+  },
+  {
+    "country_name": "Gabon Republic",
+    "standard_country_name": "Gabon"
+  },
+  {
+    "country_name": "Gambia",
+    "standard_country_name": "Gambia"
+  },
+  {
+    "country_name": "Gambia (Republic of The)",
+    "standard_country_name": "Gambia"
+  },
+  {
+    "country_name": "Gambia The",
+    "standard_country_name": "Gambia"
+  },
+  {
+    "country_name": "Geneva",
+    "standard_country_name": "Geneva"
+  },
+  {
+    "country_name": "Georgia",
+    "standard_country_name": "Georgia"
+  },
+  {
+    "country_name": "German Democratic Republic",
+    "standard_country_name": "East Germany"
+  },
+  {
+    "country_name": "German Democratic Republic (Germany)",
+    "standard_country_name": "German Democratic Republic (Germany)"
+  },
+  {
+    "country_name": "Germany",
+    "standard_country_name": "Germany"
+  },
+  {
+    "country_name": "Ghana",
+    "standard_country_name": "Ghana"
+  },
+  {
+    "country_name": "Gibraltar",
+    "standard_country_name": "Gibraltar"
+  },
+  {
+    "country_name": "Great Britain",
+    "standard_country_name": "Great Britain"
+  },
+  {
+    "country_name": "Greece",
+    "standard_country_name": "Greece"
+  },
+  {
+    "country_name": "Greenland",
+    "standard_country_name": "Greenland"
+  },
+  {
+    "country_name": "Grenada",
+    "standard_country_name": "Grenada"
+  },
+  {
+    "country_name": "Guadeloupe",
+    "standard_country_name": "Guadeloupe"
+  },
+  {
+    "country_name": "Guam",
+    "standard_country_name": "Guam"
+  },
+  {
+    "country_name": "Guatemala",
+    "standard_country_name": "Guatemala"
+  },
+  {
+    "country_name": "Guernsey",
+    "standard_country_name": "Guernsey"
+  },
+  {
+    "country_name": "Guinea",
+    "standard_country_name": "Guinea"
+  },
+  {
+    "country_name": "Guinea Bissau",
+    "standard_country_name": "Guinea-Bissau"
+  },
+  {
+    "country_name": "Guinea Republic",
+    "standard_country_name": "Guinea"
+  },
+  {
+    "country_name": "Guinea-Bissau",
+    "standard_country_name": "Guinea-Bissau"
+  },
+  {
+    "country_name": "Guinea, Republic of",
+    "standard_country_name": "Republic of Guinea"
+  },
+  {
+    "country_name": "Guyana",
+    "standard_country_name": "Guyana"
+  },
+  {
+    "country_name": "Haiti",
+    "standard_country_name": "Haiti"
+  },
+  {
+    "country_name": "Heard Island and McDonald Islands",
+    "standard_country_name": "Heard Island and McDonald Islands"
+  },
+  {
+    "country_name": "Holy See",
+    "standard_country_name": "Holy See"
+  },
+  {
+    "country_name": "Honduras",
+    "standard_country_name": "Honduras"
+  },
+  {
+    "country_name": "Honduras Pepublic",
+    "standard_country_name": "Honduras"
+  },
+  {
+    "country_name": "Hong Kong SAR",
+    "standard_country_name": "Hong Kong"
+  },
+  {
+    "country_name": "Hong Kong, China",
+    "standard_country_name": "Hong Kong"
+  },
+  {
+    "country_name": "Honour Roll: Contribution Received in Full",
+    "standard_country_name": "Honour Roll: Contribution Received in Full"
+  },
+  {
+    "country_name": "Hungary",
+    "standard_country_name": "Hungary"
+  },
+  {
+    "country_name": "Iceland",
+    "standard_country_name": "Iceland"
+  },
+  {
+    "country_name": "Independent Olympic Athletes",
+    "standard_country_name": "Independent Olympic Athletes"
+  },
+  {
+    "country_name": "India",
+    "standard_country_name": "India"
+  },
+  {
+    "country_name": "Indonesia",
+    "standard_country_name": "Indonesia"
+  },
+  {
+    "country_name": "Indonesia, Republic of",
+    "standard_country_name": "Indonesia"
+  },
+  {
+    "country_name": "Installations In International Waters",
+    "standard_country_name": "Installations In International Waters"
+  },
+  {
+    "country_name": "Intergovernmental and Other Organizations",
+    "standard_country_name": "Intergovernmental and Other Organizations"
+  },
+  {
+    "country_name": "Iran",
+    "standard_country_name": "Iran"
+  },
+  {
+    "country_name": "Iran (Islamic Republic of)",
+    "standard_country_name": "Iran"
+  },
+  {
+    "country_name": "Iran Islamic Republic of",
+    "standard_country_name": "Iran"
+  },
+  {
+    "country_name": "Iraq",
+    "standard_country_name": "Iraq"
+  },
+  {
+    "country_name": "Ireland",
+    "standard_country_name": "Ireland"
+  },
+  {
+    "country_name": "Ireland, Republic of",
+    "standard_country_name": "Ireland"
+  },
+  {
+    "country_name": "Isel Of Man",
+    "standard_country_name": "Isle of Man"
+  },
+  {
+    "country_name": "Islamic Republic of Iran",
+    "standard_country_name": "Iran"
+  },
+  {
+    "country_name": "Isle of Man",
+    "standard_country_name": "Isle of Man"
+  },
+  {
+    "country_name": "Israel",
+    "standard_country_name": "Israel"
+  },
+  {
+    "country_name": "Italy",
+    "standard_country_name": "Italy"
+  },
+  {
+    "country_name": "Ivory Coast, Republic of",
+    "standard_country_name": "Ivory Coast"
+  },
+  {
+    "country_name": "Jamaica",
+    "standard_country_name": "Jamaica"
+  },
+  {
+    "country_name": "Japan",
+    "standard_country_name": "Japan"
+  },
+  {
+    "country_name": "Jersey",
+    "standard_country_name": "Jersey"
+  },
+  {
+    "country_name": "Jordan",
+    "standard_country_name": "Jordan"
+  },
+  {
+    "country_name": "Kazakhstan",
+    "standard_country_name": "Kazakhstan"
+  },
+  {
+    "country_name": "Kenya",
+    "standard_country_name": "Kenya"
+  },
+  {
+    "country_name": "Kingdom of the Netherlands",
+    "standard_country_name": "Netherlands"
+  },
+  {
+    "country_name": "Kirghizstan",
+    "standard_country_name": "Kyrgyzstan"
+  },
+  {
+    "country_name": "Kiribati",
+    "standard_country_name": "Kiribati"
+  },
+  {
+    "country_name": "Korea, People's Democratic Republic of",
+    "standard_country_name": "North Korea"
+  },
+  {
+    "country_name": "Korea, Republic of",
+    "standard_country_name": "South Korea"
+  },
+  {
+    "country_name": "Kosovo",
+    "standard_country_name": "Kosovo"
+  },
+  {
+    "country_name": "Kosovo, Republic of",
+    "standard_country_name": "Kosovo"
+  },
+  {
+    "country_name": "Kuwait",
+    "standard_country_name": "Kuwait"
+  },
+  {
+    "country_name": "Kyrgyz Republic",
+    "standard_country_name": "Kyrgyzstan"
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "standard_country_name": "Kyrgyzstan"
+  },
+  {
+    "country_name": "Lao People's Democratic Republic",
+    "standard_country_name": "Laos"
+  },
+  {
+    "country_name": "Lao People’s Democratic Republic",
+    "standard_country_name": "Laos"
+  },
+  {
+    "country_name": "Laos",
+    "standard_country_name": "Laos"
+  },
+  {
+    "country_name": "Latvia",
+    "standard_country_name": "Latvia"
+  },
+  {
+    "country_name": "Lebanon",
+    "standard_country_name": "Lebanon"
+  },
+  {
+    "country_name": "Lesotho",
+    "standard_country_name": "Lesotho"
+  },
+  {
+    "country_name": "Liberia",
+    "standard_country_name": "Liberia"
+  },
+  {
+    "country_name": "Libya",
+    "standard_country_name": "Libya"
+  },
+  {
+    "country_name": "Liechtenstein",
+    "standard_country_name": "Liechtenstein"
+  },
+  {
+    "country_name": "Lithuania",
+    "standard_country_name": "Lithuania"
+  },
+  {
+    "country_name": "Luxembourg",
+    "standard_country_name": "Luxembourg"
+  },
+  {
+    "country_name": "Macao",
+    "standard_country_name": "Macao"
+  },
+  {
+    "country_name": "Macau SAR",
+    "standard_country_name": "Macao"
+  },
+  {
+    "country_name": "Macedonia",
+    "standard_country_name": "North Macedonia"
+  },
+  {
+    "country_name": "Madagascar",
+    "standard_country_name": "Madagascar"
+  },
+  {
+    "country_name": "Malawi",
+    "standard_country_name": "Malawi"
+  },
+  {
+    "country_name": "Malaysia",
+    "standard_country_name": "Malaysia"
+  },
+  {
+    "country_name": "Maldives",
+    "standard_country_name": "Maldives"
+  },
+  {
+    "country_name": "Maldives, Republic of",
+    "standard_country_name": "Maldives"
+  },
+  {
+    "country_name": "Mali",
+    "standard_country_name": "Mali"
+  },
+  {
+    "country_name": "Mali, Republic of",
+    "standard_country_name": "Mali"
+  },
+  {
+    "country_name": "Malta",
+    "standard_country_name": "Malta"
+  },
+  {
+    "country_name": "Marshall Islands",
+    "standard_country_name": "Marshall Islands"
+  },
+  {
+    "country_name": "Marshall Islands, Republic of the",
+    "standard_country_name": "Marshall Islands"
+  },
+  {
+    "country_name": "Martinique",
+    "standard_country_name": "Martinique"
+  },
+  {
+    "country_name": "Mauritania",
+    "standard_country_name": "Mauritania"
+  },
+  {
+    "country_name": "Mauritius",
+    "standard_country_name": "Mauritius"
+  },
+  {
+    "country_name": "Mayotte",
+    "standard_country_name": "Mayotte"
+  },
+  {
+    "country_name": "Mexico",
+    "standard_country_name": "Mexico"
+  },
+  {
+    "country_name": "Micronesia",
+    "standard_country_name": "Micronesia"
+  },
+  {
+    "country_name": "Micronesia (Federated States of)",
+    "standard_country_name": "Micronesia"
+  },
+  {
+    "country_name": "Micronesia Federated States of",
+    "standard_country_name": "Micronesia"
+  },
+  {
+    "country_name": "Micronesia, Federated States of",
+    "standard_country_name": "Micronesia"
+  },
+  {
+    "country_name": "Mixed team",
+    "standard_country_name": "Mixed team"
+  },
+  {
+    "country_name": "Moldova",
+    "standard_country_name": "Moldova"
+  },
+  {
+    "country_name": "Monaco",
+    "standard_country_name": "Monaco"
+  },
+  {
+    "country_name": "Mongolia",
+    "standard_country_name": "Mongolia"
+  },
+  {
+    "country_name": "Mongolia, People's Republic of",
+    "standard_country_name": "Mongolia"
+  },
+  {
+    "country_name": "Montenegro",
+    "standard_country_name": "Montenegro"
+  },
+  {
+    "country_name": "Montenegro, Republic of",
+    "standard_country_name": "Montenegro"
+  },
+  {
+    "country_name": "Montserrat",
+    "standard_country_name": "Montserrat"
+  },
+  {
+    "country_name": "Morocco",
+    "standard_country_name": "Morocco"
+  },
+  {
+    "country_name": "Mozambique",
+    "standard_country_name": "Mozambique"
+  },
+  {
+    "country_name": "Myanmar",
+    "standard_country_name": "Myanmar"
+  },
+  {
+    "country_name": "Myanmar (Burma)",
+    "standard_country_name": "Myanmar"
+  },
+  {
+    "country_name": "Namibia",
+    "standard_country_name": "Namibia"
+  },
+  {
+    "country_name": "Nauru",
+    "standard_country_name": "Nauru"
+  },
+  {
+    "country_name": "Nepal",
+    "standard_country_name": "Nepal"
+  },
+  {
+    "country_name": "Netherlands",
+    "standard_country_name": "Netherlands"
+  },
+  {
+    "country_name": "Netherlands (Kingdom of the)",
+    "standard_country_name": "Netherlands"
+  },
+  {
+    "country_name": "Netherlands Antilles",
+    "standard_country_name": "Netherlands Antilles"
+  },
+  {
+    "country_name": "Netherlands Antilles, The",
+    "standard_country_name": "Netherlands Antilles"
+  },
+  {
+    "country_name": "Netherlands, The",
+    "standard_country_name": "Netherlands"
+  },
+  {
+    "country_name": "Neutral Zone",
+    "standard_country_name": "Neutral Zone"
+  },
+  {
+    "country_name": "Nevis",
+    "standard_country_name": "Nevis"
+  },
+  {
+    "country_name": "New Caledonia",
+    "standard_country_name": "New Caledonia"
+  },
+  {
+    "country_name": "New Zealand",
+    "standard_country_name": "New Zealand"
+  },
+  {
+    "country_name": "Nicaragua",
+    "standard_country_name": "Nicaragua"
+  },
+  {
+    "country_name": "Niger",
+    "standard_country_name": "Niger"
+  },
+  {
+    "country_name": "Niger, Republic of the",
+    "standard_country_name": "Niger"
+  },
+  {
+    "country_name": "Nigeria",
+    "standard_country_name": "Nigeria"
+  },
+  {
+    "country_name": "Niue",
+    "standard_country_name": "Niue"
+  },
+  {
+    "country_name": "Norfolk Island",
+    "standard_country_name": "Norfolk Island"
+  },
+  {
+    "country_name": "North Korea",
+    "standard_country_name": "North Korea"
+  },
+  {
+    "country_name": "North Macedonia",
+    "standard_country_name": "North Macedonia"
+  },
+  {
+    "country_name": "Northern Ireland",
+    "standard_country_name": "Northern Ireland"
+  },
+  {
+    "country_name": "Northern Mariana Islands",
+    "standard_country_name": "Northern Mariana Islands"
+  },
+  {
+    "country_name": "Northern Mariana Islands, Commonwealth of the",
+    "standard_country_name": "Northern Mariana Islands"
+  },
+  {
+    "country_name": "Norway",
+    "standard_country_name": "Norway"
+  },
+  {
+    "country_name": "OAR",
+    "standard_country_name": "Olympic Athletes from Russia"
+  },
+  {
+    "country_name": "Oman",
+    "standard_country_name": "Oman"
+  },
+  {
+    "country_name": "Other Countries",
+    "standard_country_name": "Other Countries"
+  },
+  {
+    "country_name": "Pacific Islands",
+    "standard_country_name": "Pacific Islands"
+  },
+  {
+    "country_name": "Pakistan",
+    "standard_country_name": "Pakistan"
+  },
+  {
+    "country_name": "Palau",
+    "standard_country_name": "Palau"
+  },
+  {
+    "country_name": "Palau, Republic of",
+    "standard_country_name": "Palau"
+  },
+  {
+    "country_name": "Palestine",
+    "standard_country_name": "Palestine"
+  },
+  {
+    "country_name": "Palestinian Authority (Gaza/West Bank)",
+    "standard_country_name": "Palestine"
+  },
+  {
+    "country_name": "Panama",
+    "standard_country_name": "Panama"
+  },
+  {
+    "country_name": "Panama Canal Zone",
+    "standard_country_name": "Panama Canal Zone"
+  },
+  {
+    "country_name": "Panama, Republic of",
+    "standard_country_name": "Panama"
+  },
+  {
+    "country_name": "Papua New Guinea",
+    "standard_country_name": "Papua New Guinea"
+  },
+  {
+    "country_name": "Paraguay",
+    "standard_country_name": "Paraguay"
+  },
+  {
+    "country_name": "People's Republic of China",
+    "standard_country_name": "China"
+  },
+  {
+    "country_name": "Peru",
+    "standard_country_name": "Peru"
+  },
+  {
+    "country_name": "Philippines",
+    "standard_country_name": "Philippines"
+  },
+  {
+    "country_name": "Pitcairn",
+    "standard_country_name": "Pitcairn"
+  },
+  {
+    "country_name": "Pitcairn Islands",
+    "standard_country_name": "Pitcairn Islands"
+  },
+  {
+    "country_name": "Poland",
+    "standard_country_name": "Poland"
+  },
+  {
+    "country_name": "Portugal",
+    "standard_country_name": "Portugal"
+  },
+  {
+    "country_name": "Puerto Rico",
+    "standard_country_name": "Puerto Rico"
+  },
+  {
+    "country_name": "Qatar",
+    "standard_country_name": "Qatar"
+  },
+  {
+    "country_name": "Refugee Paralympic Team",
+    "standard_country_name": "Refugee Paralympic Team"
+  },
+  {
+    "country_name": "Republic of Korea",
+    "standard_country_name": "South Korea"
+  },
+  {
+    "country_name": "Republic Of Madagascar",
+    "standard_country_name": "Madagascar"
+  },
+  {
+    "country_name": "Republic of Moldova",
+    "standard_country_name": "Moldova"
+  },
+  {
+    "country_name": "Republic of Palau",
+    "standard_country_name": "Palau"
+  },
+  {
+    "country_name": "Republic Of Serbia",
+    "standard_country_name": "Serbia"
+  },
+  {
+    "country_name": "Reunion",
+    "standard_country_name": "Reunion Island"
+  },
+  {
+    "country_name": "Reunion Island",
+    "standard_country_name": "Reunion Island"
+  },
+  {
+    "country_name": "Rhodesia",
+    "standard_country_name": "Rhodesia"
+  },
+  {
+    "country_name": "ROC",
+    "standard_country_name": "Russian Olympic Committee"
+  },
+  {
+    "country_name": "Romania",
+    "standard_country_name": "Romania"
+  },
+  {
+    "country_name": "Russia",
+    "standard_country_name": "Russia"
+  },
+  {
+    "country_name": "Russian Federation",
+    "standard_country_name": "Russian Federation"
+  },
+  {
+    "country_name": "Rwanda",
+    "standard_country_name": "Rwanda"
+  },
+  {
+    "country_name": "Sahrawi Arab Democratic Republic",
+    "standard_country_name": "Sahrawi Arab Democratic Republic"
+  },
+  {
+    "country_name": "Saint Helena",
+    "standard_country_name": "Saint Helena"
+  },
+  {
+    "country_name": "Saint Kitts and Nevis",
+    "standard_country_name": "Saint Kitts and Nevis"
+  },
+  {
+    "country_name": "Saint Lucia",
+    "standard_country_name": "Saint Lucia"
+  },
+  {
+    "country_name": "Saint Martin",
+    "standard_country_name": "Saint Martin"
+  },
+  {
+    "country_name": "Saint Pierre Island",
+    "standard_country_name": "Saint Pierre Island"
+  },
+  {
+    "country_name": "Saint Vincent and the Grenadines",
+    "standard_country_name": "Saint Vincent and the Grenadines"
+  },
+  {
+    "country_name": "Saint-Martin",
+    "standard_country_name": "Saint Martin"
+  },
+  {
+    "country_name": "Samoa",
+    "standard_country_name": "Samoa"
+  },
+  {
+    "country_name": "Samoa, American",
+    "standard_country_name": "American Samoa"
+  },
+  {
+    "country_name": "Samoa, Independent State of",
+    "standard_country_name": "Samoa"
+  },
+  {
+    "country_name": "San Marino",
+    "standard_country_name": "San Marino"
+  },
+  {
+    "country_name": "Sao Tome and Principe",
+    "standard_country_name": "Sao Tome and Principe"
+  },
+  {
+    "country_name": "Saudi Arabia",
+    "standard_country_name": "Saudi Arabia"
+  },
+  {
+    "country_name": "Senegal",
+    "standard_country_name": "Senegal"
+  },
+  {
+    "country_name": "Serbia",
+    "standard_country_name": "Serbia"
+  },
+  {
+    "country_name": "Serbia and Montenegro",
+    "standard_country_name": "Serbia and Montenegro"
+  },
+  {
+    "country_name": "Serbia, Republic of",
+    "standard_country_name": "Serbia"
+  },
+  {
+    "country_name": "Seychelles",
+    "standard_country_name": "Seychelles"
+  },
+  {
+    "country_name": "Sierra Leone",
+    "standard_country_name": "Sierra Leone"
+  },
+  {
+    "country_name": "Singapore",
+    "standard_country_name": "Singapore"
+  },
+  {
+    "country_name": "Sint Maarten",
+    "standard_country_name": "Sint Maarten"
+  },
+  {
+    "country_name": "Sint Maarten (Dutch part)",
+    "standard_country_name": "Sint Maarten (Dutch part)"
+  },
+  {
+    "country_name": "Sint-Maarten",
+    "standard_country_name": "Sint Maarten"
+  },
+  {
+    "country_name": "Slovak Republic",
+    "standard_country_name": "Slovakia"
+  },
+  {
+    "country_name": "Slovakia",
+    "standard_country_name": "Slovakia"
+  },
+  {
+    "country_name": "Slovenia",
+    "standard_country_name": "Slovenia"
+  },
+  {
+    "country_name": "Solomon Islands",
+    "standard_country_name": "Solomon Islands"
+  },
+  {
+    "country_name": "Somalia",
+    "standard_country_name": "Somalia"
+  },
+  {
+    "country_name": "Somalia, Democratic Republic of",
+    "standard_country_name": "Somalia"
+  },
+  {
+    "country_name": "South Africa",
+    "standard_country_name": "South Africa"
+  },
+  {
+    "country_name": "South Africa, Republic of",
+    "standard_country_name": "South Africa"
+  },
+  {
+    "country_name": "South Korea",
+    "standard_country_name": "South Korea"
+  },
+  {
+    "country_name": "South Sudan",
+    "standard_country_name": "South Sudan"
+  },
+  {
+    "country_name": "South Sudan, Republic of",
+    "standard_country_name": "South Sudan"
+  },
+  {
+    "country_name": "Soviet Union",
+    "standard_country_name": "USSR"
+  },
+  {
+    "country_name": "Spain",
+    "standard_country_name": "Spain"
+  },
+  {
+    "country_name": "Sri Lanka",
+    "standard_country_name": "Sri Lanka"
+  },
+  {
+    "country_name": "St. Kitts and Nevis",
+    "standard_country_name": "Saint Kitts and Nevis"
+  },
+  {
+    "country_name": "St. Kitts-Nevis",
+    "standard_country_name": "Saint Kitts and Nevis"
+  },
+  {
+    "country_name": "St. Lucia",
+    "standard_country_name": "Saint Lucia"
+  },
+  {
+    "country_name": "St. Vincent and the Grena",
+    "standard_country_name": "St. Vincent and the Grena"
+  },
+  {
+    "country_name": "St. Vincent and the Grenadines",
+    "standard_country_name": "Saint Vincent and the Grenadines"
+  },
+  {
+    "country_name": "Stateless",
+    "standard_country_name": "Stateless"
+  },
+  {
+    "country_name": "Sudan",
+    "standard_country_name": "Sudan"
+  },
+  {
+    "country_name": "Sudan, Democratic Republic of",
+    "standard_country_name": "Sudan"
+  },
+  {
+    "country_name": "Surinam",
+    "standard_country_name": "Suriname"
+  },
+  {
+    "country_name": "Suriname",
+    "standard_country_name": "Suriname"
+  },
+  {
+    "country_name": "Svalbard and Jan Mayen",
+    "standard_country_name": "Svalbard and Jan Mayen"
+  },
+  {
+    "country_name": "Swaziland",
+    "standard_country_name": "Eswatini"
+  },
+  {
+    "country_name": "Sweden",
+    "standard_country_name": "Sweden"
+  },
+  {
+    "country_name": "Switzerland",
+    "standard_country_name": "Switzerland"
+  },
+  {
+    "country_name": "Syria",
+    "standard_country_name": "Syria"
+  },
+  {
+    "country_name": "Syrian Arab Republic",
+    "standard_country_name": "Syria"
+  },
+  {
+    "country_name": "T√ºrkiye",
+    "standard_country_name": "Turkey"
+  },
+  {
+    "country_name": "Taiwan",
+    "standard_country_name": "Taiwan"
+  },
+  {
+    "country_name": "Tajikistan",
+    "standard_country_name": "Tajikistan"
+  },
+  {
+    "country_name": "Tanzania",
+    "standard_country_name": "Tanzania"
+  },
+  {
+    "country_name": "Tanzania, United Republic of",
+    "standard_country_name": "Tanzania"
+  },
+  {
+    "country_name": "Thailand",
+    "standard_country_name": "Thailand"
+  },
+  {
+    "country_name": "Timor-Leste",
+    "standard_country_name": "Timor Leste"
+  },
+  {
+    "country_name": "Togo",
+    "standard_country_name": "Togo"
+  },
+  {
+    "country_name": "Togo, Republic of",
+    "standard_country_name": "Togo"
+  },
+  {
+    "country_name": "Tokelau Island",
+    "standard_country_name": "Tokelau Island"
+  },
+  {
+    "country_name": "Tonga",
+    "standard_country_name": "Tonga"
+  },
+  {
+    "country_name": "Total unique persons",
+    "standard_country_name": "Total unique persons"
+  },
+  {
+    "country_name": "Trade To Unspecified Countries",
+    "standard_country_name": "Trade To Unspecified Countries"
+  },
+  {
+    "country_name": "Trinidad and Tobago",
+    "standard_country_name": "Trinidad and Tobago"
+  },
+  {
+    "country_name": "Trinidad and Tobago, Republic of",
+    "standard_country_name": "Trinidad and Tobago"
+  },
+  {
+    "country_name": "Tunisia",
+    "standard_country_name": "Tunisia"
+  },
+  {
+    "country_name": "Turkey",
+    "standard_country_name": "Turkey"
+  },
+  {
+    "country_name": "Turkiye",
+    "standard_country_name": "Turkey"
+  },
+  {
+    "country_name": "Türkiye",
+    "standard_country_name": "Turkey"
+  },
+  {
+    "country_name": "Turkmenistan",
+    "standard_country_name": "Turkmenistan"
+  },
+  {
+    "country_name": "Turks and Caicos Island",
+    "standard_country_name": "Turks and Caicos Island"
+  },
+  {
+    "country_name": "Turks and Caicos Islands",
+    "standard_country_name": "Turks and Caicos Island"
+  },
+  {
+    "country_name": "Tuvalu",
+    "standard_country_name": "Tuvalu"
+  },
+  {
+    "country_name": "UAE",
+    "standard_country_name": "UAE"
+  },
+  {
+    "country_name": "Uganda",
+    "standard_country_name": "Uganda"
+  },
+  {
+    "country_name": "Ukraine",
+    "standard_country_name": "Ukraine"
+  },
+  {
+    "country_name": "Unified Team",
+    "standard_country_name": "Unified Team"
+  },
+  {
+    "country_name": "Union of Soviet Socialist Republics",
+    "standard_country_name": "USSR"
+  },
+  {
+    "country_name": "United Arab Emirates",
+    "standard_country_name": "UAE"
+  },
+  {
+    "country_name": "United Arab Republic",
+    "standard_country_name": "United Arab Republic"
+  },
+  {
+    "country_name": "United Kingdom",
+    "standard_country_name": "United Kingdom"
+  },
+  {
+    "country_name": "United Kingdom and Overseas Territories",
+    "standard_country_name": "United Kingdom and Overseas Territories"
+  },
+  {
+    "country_name": "United Kingdom of Great Britain and Northern Ireland",
+    "standard_country_name": "United Kingdom"
+  },
+  {
+    "country_name": "United Republic of Tanzania",
+    "standard_country_name": "Tanzania"
+  },
+  {
+    "country_name": "United States",
+    "standard_country_name": "USA"
+  },
+  {
+    "country_name": "United States Minor Outlying Islands",
+    "standard_country_name": "United States Minor Outlying Islands"
+  },
+  {
+    "country_name": "United States of America",
+    "standard_country_name": "USA"
+  },
+  {
+    "country_name": "Unspecified",
+    "standard_country_name": "Unspecified"
+  },
+  {
+    "country_name": "Uruguay",
+    "standard_country_name": "Uruguay"
+  },
+  {
+    "country_name": "USA",
+    "standard_country_name": "USA"
+  },
+  {
+    "country_name": "USSR",
+    "standard_country_name": "USSR"
+  },
+  {
+    "country_name": "Uzbekistan",
+    "standard_country_name": "Uzbekistan"
+  },
+  {
+    "country_name": "Vanuatu",
+    "standard_country_name": "Vanuatu"
+  },
+  {
+    "country_name": "Vatican City",
+    "standard_country_name": "Vatican City"
+  },
+  {
+    "country_name": "Venezuela",
+    "standard_country_name": "Venezuela"
+  },
+  {
+    "country_name": "Venezuela (Bolivarian Republic of)",
+    "standard_country_name": "Venezuela"
+  },
+  {
+    "country_name": "Venezuela Republica Bolivariana de",
+    "standard_country_name": "Venezuela"
+  },
+  {
+    "country_name": "Venezuela, Bolivarian Republic of",
+    "standard_country_name": "Venezuela"
+  },
+  {
+    "country_name": "Vienna",
+    "standard_country_name": "Vienna"
+  },
+  {
+    "country_name": "Viet Nam",
+    "standard_country_name": "Vietnam"
+  },
+  {
+    "country_name": "Vietnam",
+    "standard_country_name": "Vietnam"
+  },
+  {
+    "country_name": "Virgin Islands (UK)",
+    "standard_country_name": "Virgin Islands (UK)"
+  },
+  {
+    "country_name": "Virgin Islands, British",
+    "standard_country_name": "Virgin Islands (UK)"
+  },
+  {
+    "country_name": "Virgin Islands, US",
+    "standard_country_name": "Virgin Islands (USA)"
+  },
+  {
+    "country_name": "Wallis and Futuna Islands",
+    "standard_country_name": "Wallis and Futuna Islands"
+  },
+  {
+    "country_name": "West Germany",
+    "standard_country_name": "West Germany"
+  },
+  {
+    "country_name": "West Indies Federation",
+    "standard_country_name": "West Indies Federation"
+  },
+  {
+    "country_name": "Western Sahara",
+    "standard_country_name": "Western Sahara"
+  },
+  {
+    "country_name": "Yemen",
+    "standard_country_name": "Yemen"
+  },
+  {
+    "country_name": "Yemen Republic of",
+    "standard_country_name": "Yemen"
+  },
+  {
+    "country_name": "Yugoslavia",
+    "standard_country_name": "Yugoslavia"
+  },
+  {
+    "country_name": "Zaire",
+    "standard_country_name": "DR Congo"
+  },
+  {
+    "country_name": "Zambia",
+    "standard_country_name": "Zambia"
+  },
+  {
+    "country_name": "Zimbabwe",
+    "standard_country_name": "Zimbabwe"
+  },
+  {
+    "country_name": "Scotland",
+    "standard_country_name": "Scotland"
+  }
+]

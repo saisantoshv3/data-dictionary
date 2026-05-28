@@ -1,0 +1,10 @@
+# Internal / private files — do not publish
+MAINTAINER_NOTES.md
+
+# Python scripts & virtual env
+scripts/
+.venv/
+
+# OS junk
+.DS_Store
+__pycache__/
